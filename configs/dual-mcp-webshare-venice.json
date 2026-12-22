@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "webshare": {
+      "url": "https://mcp.webshare.io/"
+    },
+    "venice": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@veniceai/mcp-server"
+      ],
+      "env": {
+        "VENICE_API_KEY": "YOUR_VENICE_API_KEY"
+      }
+    }
+  }
+}
