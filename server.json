@@ -1,0 +1,16 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
+  "name": "io.github.titanguard132/webshare-mcp-ai-agent-starter",
+  "description": "Ready-to-run configuration template connecting Claude Code, Cursor, Windsurf, Cline, and Claude Desktop to Webshare's official hosted Streamable HTTP Remote MCP server (https://mcp.webshare.io/) plus optional dual-MCP setup with Venice AI.",
+  "repository": {
+    "url": "https://github.com/TitanGuard132/webshare-mcp-ai-agent-starter",
+    "source": "github"
+  },
+  "version": "1.0.1",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.webshare.io/"
+    }
+  ]
+}
