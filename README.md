@@ -11,15 +11,18 @@ No local Node/Python MCP wrapper to compile or maintain. Connect via Streamable 
 
 ---
 
-## Step 1 (15 Seconds): Claim 10 FREE Permanent Proxies (Zero Credit Card)
+## Step 1 (15 Seconds): Start Free or Switch From $8/GB Enterprise Proxies to ~$6/mo Static US ISP
 
-Before authenticating the remote MCP server, create your free Webshare account:
+Before authenticating the remote MCP server, open your Webshare account:
 
-👉 **[Claim 10 FREE High-Speed Proxies + 1 GB/mo (No Credit Card Required)](https://www.webshare.io/?referral_code=dwphcnxprp56)**
+- **Production Scrapers & AI Agents (Paid Tier):** Cut Bright Data / Oxylabs bills with **Static Residential US ISP (`~$6.00/mo`)**, **Datacenter (`$2.99/mo`)**, or **Rotating Residential (`$3.50/GB -> $1.40/GB`)** + up to **30% off annual billing**.
+- **Zero-Risk Sandbox:** Test `https://mcp.webshare.io/` first with **10 FREE permanent datacenter proxies + 1 GB/mo (no credit card required)**.
 
-*(Referral code: `dwphcnxprp56` — **tip:** pause ad-blockers briefly while signing up so your free account activates smoothly.)*
+👉 **[Start on Webshare — Static US ISP (~$6/mo) or 10 Free Proxies](https://www.webshare.io/?referral_code=dwphcnxprp56)** · **[Compare Official Pricing](https://www.webshare.io/pricing)**
 
-> **Transparent Win-Win Disclosure ($0 Extra Cost to You):** Signing up through **[this link](https://www.webshare.io/?referral_code=dwphcnxprp56)** gives you the exact same **10 FREE permanent proxies + 1 GB/mo forever (no credit card)** and up to **30% off annual plans**, while Webshare credits us for maintaining these open-source MCP & Python scraping templates at **$0 extra cost to you**.
+*(Referral code: `dwphcnxprp56` — **tip:** pause ad-blockers briefly while signing up so account tracking stays intact.)*
+
+> **Upfront Disclosure ($0 Extra Cost to You):** Signing up through **[this link](https://www.webshare.io/?referral_code=dwphcnxprp56)** gives you the exact same pricing and free tier as Webshare's public site while supporting maintenance of these open-source MCP & Python scraping templates at **$0 extra cost to you**.
 
 ---
 
